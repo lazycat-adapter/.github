@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:39:38+00:00",
+  "generated_at": "2026-12-24T03:25:33+00:00",
   "org": "lazycat-adapter",
   "total": 36,
   "shared": [
@@ -148,7 +148,7 @@
       "source_version": "9.1.0",
       "store_version": "10.0.0",
       "store_name": "2FAuth",
-      "downloads": 484,
+      "downloads": 485,
       "lock_status": "submitted",
       "review_status": "waiting",
       "review_id": "25918",
@@ -608,7 +608,7 @@
       "source_version": "2026.12.8919",
       "store_version": "2026.12.8926",
       "store_name": "RSSHub",
-      "downloads": 352,
+      "downloads": 354,
       "lock_status": "submitted",
       "review_status": "waiting",
       "review_id": "25996",
