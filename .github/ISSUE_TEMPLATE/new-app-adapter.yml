@@ -17,6 +17,14 @@ body:
     validations:
       required: true
   - type: input
+    id: repo_name
+    attributes:
+      label: 建议仓库名
+      description: 必须全小写并使用连字符（kebab-case），以 -adapter 结尾，匹配 ^[a-z0-9]+(?:-[a-z0-9]+)*-adapter$
+      placeholder: 例如：vue-torrent-adapter（对应 VueTorrent）
+    validations:
+      required: false
+  - type: input
     id: upstream_url
     attributes:
       label: 上游仓库或镜像地址

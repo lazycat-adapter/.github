@@ -14,6 +14,21 @@
 
 > 严禁在未获明确确认的情况下，为上述仓库开启 `stores.official.enabled: true` 或添加定时自动送审 `schedule`。
 
+### 仓库命名规范
+
+所有新建 `*-adapter` 仓库必须使用**全小写 + 连字符（kebab-case）**并以 `-adapter` 结尾，严格匹配正则：
+
+```text
+^[a-z0-9]+(?:-[a-z0-9]+)*-adapter$
+```
+
+- 禁止大写字母、下划线 `_`、连续连字符 `--` 或多余空格。
+- 驼峰或多词应用名按单词边界拆分转小写加连字符：
+  - `VueTorrent` → `vue-torrent-adapter`
+  - `Home Assistant` → `home-assistant-adapter`
+  - `BiliNote` → `bilinote-adapter`（既有仓库维持不变，新开仓统一严格遵循）
+- 组织巡检脚本 `org-dashboard.py` 会自动检查所有 `*-adapter` 仓库名，违规会标记 `invalid-repo-name` 并进入异常告警。
+
 ## 2. Git 协作规范
 
 - **推送前必须先拉取远程同名分支**：在任何 `*-adapter` 仓库执行 `git push` 前，必须先运行 `git fetch origin && git pull --rebase origin <branch>`，避免覆盖 CI 自动提交的 `.lazycat-action.lock.yml`、`package.yml` 或审核回执。
