@@ -1,0 +1,61 @@
+name: 新应用接入申请
+description: 提交一个希望纳入 lazycat-adapter 自动适配与维护的新应用（一应用一仓）
+title: "[New Adapter] <应用名>"
+labels:
+  - new-adapter
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢提交新应用接入申请！`lazycat-adapter` 采用**一应用一仓**模式，请尽量提供准确的上游地址与期望包名。
+  - type: input
+    id: app_name
+    attributes:
+      label: 应用名称
+      placeholder: 例如：2FAuth / Memos / LobeChat
+    validations:
+      required: true
+  - type: input
+    id: upstream_url
+    attributes:
+      label: 上游仓库或镜像地址
+      description: GitHub/GitLab 仓库链接，或 Docker Hub/GHCR 镜像名
+      placeholder: https://github.com/owner/repo 或 ghcr.io/owner/image
+    validations:
+      required: true
+  - type: input
+    id: package_id
+    attributes:
+      label: 建议的懒猫包名
+      description: 若不确定可先查懒猫商店；若 cloud.lazycat.app.* 已被占用请说明备用包名
+      placeholder: cloud.lazycat.app.example
+    validations:
+      required: false
+  - type: dropdown
+    id: source_kind
+    attributes:
+      label: 来源类型
+      options:
+        - OCI 官方镜像
+        - Git Release + Dockerfile
+        - Git Release + 源码构建
+        - 不确定（需评估）
+    validations:
+      required: true
+  - type: dropdown
+    id: submit_policy
+    attributes:
+      label: 送审策略
+      options:
+        - 开启自动提交官方商店审核
+        - 仅打包，人工提交审核（内部业务约定）
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 特殊需求 / 部署参数 / 权限说明
+      placeholder: 例如：是否需要非 root 运行、数据库服务、特定环境变量或登录注入
+    validations:
+      required: false

@@ -1,0 +1,39 @@
+name: 适配仓异常反馈
+description: 反馈某个 *-adapter 仓库的审核被拒、升级失败、启动报错或包名冲突
+title: "[Adapter Issue] <repo-name>: <简短描述>"
+labels:
+  - adapter-issue
+body:
+  - type: input
+    id: repo_name
+    attributes:
+      label: 关联仓库名
+      placeholder: 例如：donetick-adapter
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题类型
+      options:
+        - 审核被拒
+        - 升级失败 / Actions 报错
+        - 容器启动报错 / 权限问题
+        - 包名冲突
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 失败 Actions 链接 / 审核单号 / 报错日志
+      placeholder: 贴出 GitHub Actions 运行链接、审核单号或关键日志片段
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望处理方式
+      placeholder: 例如：修复后重新提交审核 / 暂时关闭自动送审
+    validations:
+      required: false

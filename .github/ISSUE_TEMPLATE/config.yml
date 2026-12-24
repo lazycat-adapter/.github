@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: lazycat-action 文档与配置说明
+    url: https://github.com/lazycat-adapter/lazycat-action/blob/main/skills/lazycat-github-action/references/configuration.md
+    about: 查看最新 lazycat-action@v1 配置字段与发布机制
+  - name: 懒猫微服应用商店
+    url: https://lazycat.cloud/appstore
+    about: 查询应用是否已被收录或包名是否已被占用
