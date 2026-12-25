@@ -10,7 +10,6 @@
 - **不开启自动提交的仓库**（详见 [org-policy.json](org-policy.json)）：
   - `xiaohongshu-mcp-adapter`：内部业务约定，不开启自动提交
   - `zhinianboke-adapter`：内部业务约定，不开启自动提交
-  - `vue-torrent-adapter`：由其他同事维护，已关闭自动提交
 
 > 严禁在未获明确确认的情况下，为上述仓库开启 `stores.official.enabled: true` 或添加定时自动送审 `schedule`。
 
