@@ -2,7 +2,7 @@
 
 懒猫微服应用自动化适配组织 — 坚持**一应用一仓**、统一复用 [`lazycat-action@v1`](https://github.com/lazycat-adapter/lazycat-action) 引擎与 SDK 发布通道。
 
-> 🕒 最近巡检：`2026-12-26T17:40:10+00:00` · 总计 **53** 个适配仓 · 自动跟进 **52** · 人工/关闭 **1** · 商店已同步 **37** · 审核中 **15** · 异常告警 **1**
+> 🕒 最近巡检：`2026-12-27T05:51:48+00:00` · 总计 **53** 个适配仓 · 自动跟进 **52** · 人工/关闭 **1** · 商店已同步 **36** · 审核中 **16** · 异常告警 **1**
 
 📥 **需要接入新应用或反馈问题？** 前往 [提交新应用接入 / 问题反馈 Issue](https://github.com/lazycat-adapter/.github/issues/new/choose)。
 
@@ -30,7 +30,7 @@
 | [`cloud.lazycat.app.bookorbit`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.bookorbit) | [`bookorbit-adapter`](https://github.com/lazycat-adapter/bookorbit-adapter) | `3.13.0` / `3.13.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #25580` | ok |
 | [`cloud.lazycat.app.browser-use`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.browser-use) | [`browser-use-adapter`](https://github.com/lazycat-adapter/browser-use-adapter) | `1.0.14` / `1.0.14` | ✅⁠ ⁠已⁠同⁠步 | `canceled #25604` | ok |
 | [`cloud.lazycat.app.c2fauth`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.c2fauth) | [`c2fauth-adapter`](https://github.com/lazycat-adapter/c2fauth-adapter) | `10.0.0` / `10.0.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #25991` | ok |
-| [`cloud.lazycat.app.danmu-api`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.danmu-api) | [`danmu-api-adapter`](https://github.com/lazycat-adapter/danmu-api-adapter) | `1.22.6` / `1.22.6` | ✅⁠ ⁠已⁠同⁠步 | `approved #26298` | ok |
+| [`cloud.lazycat.app.danmu-api`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.danmu-api) | [`danmu-api-adapter`](https://github.com/lazycat-adapter/danmu-api-adapter) | `1.23.0` / `1.22.6` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26404` | ok |
 | [`cloud.lazycat.app.dbx`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.dbx) | [`dbx-adapter`](https://github.com/lazycat-adapter/dbx-adapter) | `0.6.85` / `0.6.85` | ✅⁠ ⁠已⁠同⁠步 | `approved #26274` | ok |
 | [`cloud.lazycat.app.deeptutor`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.deeptutor) | [`deeptutor-adapter`](https://github.com/lazycat-adapter/deeptutor-adapter) | `1.7.8` / `1.7.8` | ✅⁠ ⁠已⁠同⁠步 | `approved #26297` | ok |
 | [`cloud.lazycat.app.donetick`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.donetick) | [`donetick-adapter`](https://github.com/lazycat-adapter/donetick-adapter) | `0.1.94` / `0.1.94` | ✅⁠ ⁠已⁠同⁠步 | `approved #25519` | ok |
@@ -63,7 +63,7 @@
 | [`cloud.lazycat.app.prowlarr`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.prowlarr) | [`prowlarr-adapter`](https://github.com/lazycat-adapter/prowlarr-adapter) | `3.2.1` / `3.2.1-5871` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26296` | ok |
 | [`cloud.lazycat.app.qbittorrent`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.qbittorrent) | [`qbittorrent-adapter`](https://github.com/lazycat-adapter/qbittorrent-adapter) | `6.3.2` / `6.3.2` | ✅⁠ ⁠已⁠同⁠步 | `approved #26302` | ok |
 | [`cloud.lazycat.app.qinglong`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.qinglong) | [`qinglong-adapter`](https://github.com/lazycat-adapter/qinglong-adapter) | `2.24.0` / `2.24.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #23443` | ok |
-| [`cloud.lazycat.app.rsshub`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.rsshub) | [`rsshub-adapter`](https://github.com/lazycat-adapter/rsshub-adapter) | `2026.12.9025` / `2026.12.9024` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26338` | ok |
+| [`cloud.lazycat.app.rsshub`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.rsshub) | [`rsshub-adapter`](https://github.com/lazycat-adapter/rsshub-adapter) | `2026.12.9026` / `2026.12.9024` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26396` | ok |
 | [`cloud.lazycat.app.gitearunner`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.gitearunner) | [`runner-adapter`](https://github.com/lazycat-adapter/runner-adapter) | `6.2.1` / `6.2.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #25541` | ok |
 | [`white.lazycat.app.rustfs`](https://lazycat.cloud/appstore/detail/white.lazycat.app.rustfs) | [`rustfs-adapter`](https://github.com/lazycat-adapter/rustfs-adapter) | `1.1.0` / `1.1.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #25698` | ok |
 | [`xyz.mxue.searxng`](https://lazycat.cloud/appstore/detail/xyz.mxue.searxng) | [`searxng-adapter`](https://github.com/lazycat-adapter/searxng-adapter) | `2026.12.26` / `0.0.4` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26358` | ok |
