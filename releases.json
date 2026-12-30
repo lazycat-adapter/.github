@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:32:22+00:00",
+  "generated_at": "2026-12-30T08:53:53+00:00",
   "org": "lazycat-adapter",
   "total": 55,
   "shared": [
@@ -19,23 +19,19 @@
     "zhinianboke-adapter": "内部业务约定，不开启自动提交"
   },
   "conflicts": {},
-  "alerts": [
-    "**CI 运行失败** `affine2-adapter`：最近一次运行 `#81` 结论为 `failure`（[查看日志](https://github.com/lazycat-adapter/affine2-adapter/actions/runs/52695856994)）",
-    "**CI 运行失败** `gitea-adapter`：最近一次运行 `#48` 结论为 `failure`（[查看日志](https://github.com/lazycat-adapter/gitea-adapter/actions/runs/52618738251)）",
-    "**CI 运行失败** `qinglong-adapter`：最近一次运行 `#66` 结论为 `failure`（[查看日志](https://github.com/lazycat-adapter/qinglong-adapter/actions/runs/52701229212)）"
-  ],
+  "alerts": [],
   "adapters": [
     {
       "repo": "affine2-adapter",
       "package_id": "cloud.lazycat.app.affine2",
-      "local_version": "0.27.8",
-      "source_version": "0.27.4",
+      "local_version": "0.27.9",
+      "source_version": "0.27.5",
       "store_version": "0.27.8",
       "store_name": "AFFiNE",
-      "downloads": 18,
+      "downloads": 19,
       "lock_status": "submitted",
-      "review_status": "approved",
-      "review_id": "24370",
+      "review_status": "waiting",
+      "review_id": "26811",
       "official_enabled": true,
       "policy": "auto_sync",
       "policy_note": "",
@@ -47,12 +43,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52695856994,
-        "run_number": 81,
+        "run_id": 52707799090,
+        "run_number": 83,
         "status": "completed",
-        "conclusion": "failure",
-        "html_url": "https://github.com/lazycat-adapter/affine2-adapter/actions/runs/52695856994",
-        "created_at": "2026-12-30T06:35:25Z"
+        "conclusion": "success",
+        "html_url": "https://github.com/lazycat-adapter/affine2-adapter/actions/runs/52707799090",
+        "created_at": "2026-12-30T08:00:46Z"
       },
       "drift": []
     },
@@ -109,12 +105,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52610105188,
-        "run_number": 10,
+        "run_id": 52706435962,
+        "run_number": 11,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/anirss-adapter/actions/runs/52610105188",
-        "created_at": "2026-12-29T20:44:58Z"
+        "html_url": "https://github.com/lazycat-adapter/anirss-adapter/actions/runs/52706435962",
+        "created_at": "2026-12-30T07:51:05Z"
       },
       "drift": []
     },
@@ -140,12 +136,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52609641997,
-        "run_number": 14,
+        "run_id": 52705173889,
+        "run_number": 15,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/autobangumi-adapter/actions/runs/52609641997",
-        "created_at": "2026-12-29T20:42:16Z"
+        "html_url": "https://github.com/lazycat-adapter/autobangumi-adapter/actions/runs/52705173889",
+        "created_at": "2026-12-30T07:42:11Z"
       },
       "drift": []
     },
@@ -373,7 +369,7 @@
       "source_version": "1.8.0",
       "store_version": "1.8.0",
       "store_name": "DeepTutor",
-      "downloads": 48,
+      "downloads": 51,
       "lock_status": "submitted",
       "review_status": "waiting",
       "review_id": "26745",
@@ -524,14 +520,14 @@
     {
       "repo": "gitea-adapter",
       "package_id": "cloud.lazycat.app.gitea",
-      "local_version": "28.5.1",
-      "source_version": "28.5.0",
+      "local_version": "29.0.0",
+      "source_version": "29.0.0",
       "store_version": "28.5.1",
       "store_name": "Gitea",
       "downloads": 510,
       "lock_status": "submitted",
-      "review_status": "approved",
-      "review_id": "26513",
+      "review_status": "waiting",
+      "review_id": "26810",
       "official_enabled": true,
       "policy": "auto_sync",
       "policy_note": "",
@@ -543,12 +539,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52618738251,
-        "run_number": 48,
+        "run_id": 52707184953,
+        "run_number": 50,
         "status": "completed",
-        "conclusion": "failure",
-        "html_url": "https://github.com/lazycat-adapter/gitea-adapter/actions/runs/52618738251",
-        "created_at": "2026-12-29T21:34:56Z"
+        "conclusion": "success",
+        "html_url": "https://github.com/lazycat-adapter/gitea-adapter/actions/runs/52707184953",
+        "created_at": "2026-12-30T07:56:24Z"
       },
       "drift": []
     },
@@ -652,7 +648,7 @@
       "source_version": "2026.12.4",
       "store_version": "2026.12.4",
       "store_name": "HomeAssistant",
-      "downloads": 636,
+      "downloads": 637,
       "lock_status": "submitted",
       "review_status": "waiting",
       "review_id": "26758",
@@ -776,7 +772,7 @@
       "source_version": "0.25.350",
       "store_version": "0.25.350",
       "store_name": "Jackett",
-      "downloads": 517,
+      "downloads": 518,
       "lock_status": "submitted",
       "review_status": "waiting",
       "review_id": "26762",
@@ -1008,12 +1004,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52610253975,
-        "run_number": 10,
+        "run_id": 52706782640,
+        "run_number": 11,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/myip-adapter/actions/runs/52610253975",
-        "created_at": "2026-12-29T20:45:46Z"
+        "html_url": "https://github.com/lazycat-adapter/myip-adapter/actions/runs/52706782640",
+        "created_at": "2026-12-30T07:53:31Z"
       },
       "drift": []
     },
@@ -1256,12 +1252,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52611338398,
-        "run_number": 13,
+        "run_id": 52707947307,
+        "run_number": 14,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/prowlarr-adapter/actions/runs/52611338398",
-        "created_at": "2026-12-29T20:52:03Z"
+        "html_url": "https://github.com/lazycat-adapter/prowlarr-adapter/actions/runs/52707947307",
+        "created_at": "2026-12-30T08:01:43Z"
       },
       "drift": []
     },
@@ -1299,14 +1295,14 @@
     {
       "repo": "qinglong-adapter",
       "package_id": "cloud.lazycat.app.qinglong",
-      "local_version": "2.24.0",
-      "source_version": "2.24.0",
+      "local_version": "2.25.0",
+      "source_version": "2.25.0",
       "store_version": "2.24.0",
       "store_name": "青龙面板",
       "downloads": 166,
       "lock_status": "submitted",
-      "review_status": "approved",
-      "review_id": "23443",
+      "review_status": "waiting",
+      "review_id": "26815",
       "official_enabled": true,
       "policy": "auto_sync",
       "policy_note": "",
@@ -1318,12 +1314,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52701229212,
-        "run_number": 66,
+        "run_id": 52713815671,
+        "run_number": 72,
         "status": "completed",
-        "conclusion": "failure",
-        "html_url": "https://github.com/lazycat-adapter/qinglong-adapter/actions/runs/52701229212",
-        "created_at": "2026-12-30T07:14:20Z"
+        "conclusion": "success",
+        "html_url": "https://github.com/lazycat-adapter/qinglong-adapter/actions/runs/52713815671",
+        "created_at": "2026-12-30T08:40:31Z"
       },
       "drift": []
     },
