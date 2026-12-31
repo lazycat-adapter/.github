@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:28:05+00:00",
+  "generated_at": "2026-12-31T01:30:00+00:00",
   "org": "lazycat-adapter",
   "total": 55,
   "shared": [
@@ -107,12 +107,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52706435962,
-        "run_number": 11,
+        "run_id": 52831072385,
+        "run_number": 12,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/anirss-adapter/actions/runs/52706435962",
-        "created_at": "2026-12-30T07:51:05Z"
+        "html_url": "https://github.com/lazycat-adapter/anirss-adapter/actions/runs/52831072385",
+        "created_at": "2026-12-30T20:12:40Z"
       },
       "drift": []
     },
@@ -138,12 +138,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52705173889,
-        "run_number": 15,
+        "run_id": 52830592096,
+        "run_number": 16,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/autobangumi-adapter/actions/runs/52705173889",
-        "created_at": "2026-12-30T07:42:11Z"
+        "html_url": "https://github.com/lazycat-adapter/autobangumi-adapter/actions/runs/52830592096",
+        "created_at": "2026-12-30T20:09:54Z"
       },
       "drift": []
     },
@@ -169,12 +169,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52755282836,
-        "run_number": 42,
+        "run_id": 52857120755,
+        "run_number": 43,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/bilinote-adapter/actions/runs/52755282836",
-        "created_at": "2026-12-30T13:01:07Z"
+        "html_url": "https://github.com/lazycat-adapter/bilinote-adapter/actions/runs/52857120755",
+        "created_at": "2026-12-30T22:54:46Z"
       },
       "drift": []
     },
@@ -200,12 +200,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52747163367,
-        "run_number": 46,
+        "run_id": 52852421299,
+        "run_number": 47,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/bilisum-adapter/actions/runs/52747163367",
-        "created_at": "2026-12-30T12:10:45Z"
+        "html_url": "https://github.com/lazycat-adapter/bilisum-adapter/actions/runs/52852421299",
+        "created_at": "2026-12-30T22:23:49Z"
       },
       "drift": []
     },
@@ -231,12 +231,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52748778885,
-        "run_number": 37,
+        "run_id": 52853632836,
+        "run_number": 38,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/bookorbit-adapter/actions/runs/52748778885",
-        "created_at": "2026-12-30T12:20:47Z"
+        "html_url": "https://github.com/lazycat-adapter/bookorbit-adapter/actions/runs/52853632836",
+        "created_at": "2026-12-30T22:31:36Z"
       },
       "drift": []
     },
@@ -309,7 +309,7 @@
       "source_version": "1.23.0",
       "store_version": "1.23.0",
       "store_name": "LogVar 弹幕 API",
-      "downloads": 39,
+      "downloads": 40,
       "lock_status": "submitted",
       "review_status": "approved",
       "review_id": "26404",
@@ -324,12 +324,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52722286667,
-        "run_number": 11,
+        "run_id": 52837056589,
+        "run_number": 12,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/danmu-api-adapter/actions/runs/52722286667",
-        "created_at": "2026-12-30T09:34:29Z"
+        "html_url": "https://github.com/lazycat-adapter/danmu-api-adapter/actions/runs/52837056589",
+        "created_at": "2026-12-30T20:48:23Z"
       },
       "drift": []
     },
@@ -355,12 +355,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52748356663,
-        "run_number": 12,
+        "run_id": 52853104124,
+        "run_number": 13,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/dbx-adapter/actions/runs/52748356663",
-        "created_at": "2026-12-30T12:18:10Z"
+        "html_url": "https://github.com/lazycat-adapter/dbx-adapter/actions/runs/52853104124",
+        "created_at": "2026-12-30T22:28:16Z"
       },
       "drift": []
     },
@@ -386,12 +386,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52719129622,
-        "run_number": 11,
+        "run_id": 52835644366,
+        "run_number": 12,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/deeptutor-adapter/actions/runs/52719129622",
-        "created_at": "2026-12-30T09:14:51Z"
+        "html_url": "https://github.com/lazycat-adapter/deeptutor-adapter/actions/runs/52835644366",
+        "created_at": "2026-12-30T20:39:51Z"
       },
       "drift": []
     },
@@ -448,12 +448,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52698283509,
-        "run_number": 59,
+        "run_id": 52826677193,
+        "run_number": 60,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/douyin-download-adapter/actions/runs/52698283509",
-        "created_at": "2026-12-30T06:53:08Z"
+        "html_url": "https://github.com/lazycat-adapter/douyin-download-adapter/actions/runs/52826677193",
+        "created_at": "2026-12-30T19:46:32Z"
       },
       "drift": []
     },
@@ -479,12 +479,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52736729306,
-        "run_number": 12,
+        "run_id": 52843866550,
+        "run_number": 13,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/fast-note-sync-adapter/actions/runs/52736729306",
-        "created_at": "2026-12-30T11:04:46Z"
+        "html_url": "https://github.com/lazycat-adapter/fast-note-sync-adapter/actions/runs/52843866550",
+        "created_at": "2026-12-30T21:30:05Z"
       },
       "drift": []
     },
@@ -510,12 +510,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52757351557,
-        "run_number": 12,
+        "run_id": 52857652309,
+        "run_number": 13,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/fluxdown-adapter/actions/runs/52757351557",
-        "created_at": "2026-12-30T13:13:27Z"
+        "html_url": "https://github.com/lazycat-adapter/fluxdown-adapter/actions/runs/52857652309",
+        "created_at": "2026-12-30T22:58:28Z"
       },
       "drift": []
     },
@@ -541,12 +541,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52724801675,
-        "run_number": 51,
+        "run_id": 52838025897,
+        "run_number": 52,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/gitea-adapter/actions/runs/52724801675",
-        "created_at": "2026-12-30T09:50:14Z"
+        "html_url": "https://github.com/lazycat-adapter/gitea-adapter/actions/runs/52838025897",
+        "created_at": "2026-12-30T20:54:25Z"
       },
       "drift": []
     },
@@ -572,12 +572,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52722542890,
-        "run_number": 11,
+        "run_id": 52837134851,
+        "run_number": 12,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/go-novel-dl-adapter/actions/runs/52722542890",
-        "created_at": "2026-12-30T09:36:03Z"
+        "html_url": "https://github.com/lazycat-adapter/go-novel-dl-adapter/actions/runs/52837134851",
+        "created_at": "2026-12-30T20:48:52Z"
       },
       "drift": []
     },
@@ -650,7 +650,7 @@
       "source_version": "2026.12.4",
       "store_version": "2026.12.4",
       "store_name": "HomeAssistant",
-      "downloads": 644,
+      "downloads": 645,
       "lock_status": "submitted",
       "review_status": "approved",
       "review_id": "26758",
@@ -696,12 +696,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52754544260,
-        "run_number": 80,
+        "run_id": 52856096083,
+        "run_number": 81,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/i-notebook-adapter/actions/runs/52754544260",
-        "created_at": "2026-12-30T12:56:32Z"
+        "html_url": "https://github.com/lazycat-adapter/i-notebook-adapter/actions/runs/52856096083",
+        "created_at": "2026-12-30T22:47:53Z"
       },
       "drift": []
     },
@@ -758,12 +758,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52737996779,
-        "run_number": 113,
+        "run_id": 52845302609,
+        "run_number": 114,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/immich-adapter/actions/runs/52737996779",
-        "created_at": "2026-12-30T11:12:29Z"
+        "html_url": "https://github.com/lazycat-adapter/immich-adapter/actions/runs/52845302609",
+        "created_at": "2026-12-30T21:38:52Z"
       },
       "drift": []
     },
@@ -789,12 +789,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52774026781,
-        "run_number": 12,
+        "run_id": 52868538209,
+        "run_number": 13,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/jackett-adapter/actions/runs/52774026781",
-        "created_at": "2026-12-30T14:50:27Z"
+        "html_url": "https://github.com/lazycat-adapter/jackett-adapter/actions/runs/52868538209",
+        "created_at": "2026-12-31T00:13:27Z"
       },
       "drift": []
     },
@@ -820,12 +820,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52734601944,
-        "run_number": 11,
+        "run_id": 52842116929,
+        "run_number": 12,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/jellyfinsingle-adapter/actions/runs/52734601944",
-        "created_at": "2026-12-30T10:51:22Z"
+        "html_url": "https://github.com/lazycat-adapter/jellyfinsingle-adapter/actions/runs/52842116929",
+        "created_at": "2026-12-30T21:19:20Z"
       },
       "drift": []
     },
@@ -851,12 +851,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52700654197,
-        "run_number": 100,
+        "run_id": 52828051595,
+        "run_number": 101,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/jenkins-adapter/actions/runs/52700654197",
-        "created_at": "2026-12-30T07:10:18Z"
+        "html_url": "https://github.com/lazycat-adapter/jenkins-adapter/actions/runs/52828051595",
+        "created_at": "2026-12-30T19:54:41Z"
       },
       "drift": []
     },
@@ -882,12 +882,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52747682027,
-        "run_number": 51,
+        "run_id": 52852487925,
+        "run_number": 52,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/landppt-adapter/actions/runs/52747682027",
-        "created_at": "2026-12-30T12:14:00Z"
+        "html_url": "https://github.com/lazycat-adapter/landppt-adapter/actions/runs/52852487925",
+        "created_at": "2026-12-30T22:24:15Z"
       },
       "drift": []
     },
@@ -1006,12 +1006,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52706782640,
-        "run_number": 11,
+        "run_id": 52831224137,
+        "run_number": 12,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/myip-adapter/actions/runs/52706782640",
-        "created_at": "2026-12-30T07:53:31Z"
+        "html_url": "https://github.com/lazycat-adapter/myip-adapter/actions/runs/52831224137",
+        "created_at": "2026-12-30T20:13:33Z"
       },
       "drift": []
     },
@@ -1068,12 +1068,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52746972349,
-        "run_number": 43,
+        "run_id": 52852859351,
+        "run_number": 44,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/octop-adapter/actions/runs/52746972349",
-        "created_at": "2026-12-30T12:09:33Z"
+        "html_url": "https://github.com/lazycat-adapter/octop-adapter/actions/runs/52852859351",
+        "created_at": "2026-12-30T22:26:39Z"
       },
       "drift": []
     },
@@ -1130,12 +1130,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52745684951,
-        "run_number": 12,
+        "run_id": 52850990185,
+        "run_number": 13,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/outline-adapter/actions/runs/52745684951",
-        "created_at": "2026-12-30T12:01:28Z"
+        "html_url": "https://github.com/lazycat-adapter/outline-adapter/actions/runs/52850990185",
+        "created_at": "2026-12-30T22:14:54Z"
       },
       "drift": []
     },
@@ -1223,12 +1223,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52747119212,
-        "run_number": 88,
+        "run_id": 52852699943,
+        "run_number": 89,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/plex-adapter/actions/runs/52747119212",
-        "created_at": "2026-12-30T12:10:28Z"
+        "html_url": "https://github.com/lazycat-adapter/plex-adapter/actions/runs/52852699943",
+        "created_at": "2026-12-30T22:25:35Z"
       },
       "drift": []
     },
@@ -1254,12 +1254,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52707947307,
-        "run_number": 14,
+        "run_id": 52832142966,
+        "run_number": 15,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/prowlarr-adapter/actions/runs/52707947307",
-        "created_at": "2026-12-30T08:01:43Z"
+        "html_url": "https://github.com/lazycat-adapter/prowlarr-adapter/actions/runs/52832142966",
+        "created_at": "2026-12-30T20:18:57Z"
       },
       "drift": []
     },
@@ -1285,12 +1285,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52738315198,
-        "run_number": 13,
+        "run_id": 52845322861,
+        "run_number": 14,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/qbittorrent-adapter/actions/runs/52738315198",
-        "created_at": "2026-12-30T11:14:27Z"
+        "html_url": "https://github.com/lazycat-adapter/qbittorrent-adapter/actions/runs/52845322861",
+        "created_at": "2026-12-30T21:39:00Z"
       },
       "drift": []
     },
@@ -1316,12 +1316,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52713815671,
-        "run_number": 72,
+        "run_id": 52827998269,
+        "run_number": 73,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/qinglong-adapter/actions/runs/52713815671",
-        "created_at": "2026-12-30T08:40:31Z"
+        "html_url": "https://github.com/lazycat-adapter/qinglong-adapter/actions/runs/52827998269",
+        "created_at": "2026-12-30T19:54:21Z"
       },
       "drift": []
     },
@@ -1347,26 +1347,26 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52723583594,
-        "run_number": 11,
+        "run_id": 52837519520,
+        "run_number": 12,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/radarr-adapter/actions/runs/52723583594",
-        "created_at": "2026-12-30T09:42:37Z"
+        "html_url": "https://github.com/lazycat-adapter/radarr-adapter/actions/runs/52837519520",
+        "created_at": "2026-12-30T20:51:15Z"
       },
       "drift": []
     },
     {
       "repo": "rsshub-adapter",
       "package_id": "cloud.lazycat.app.rsshub",
-      "local_version": "2026.12.9046",
-      "source_version": "2026.12.9046",
+      "local_version": "2026.12.9048",
+      "source_version": "2026.12.9048",
       "store_version": "2026.12.9040",
       "store_name": "RSSHub",
       "downloads": 403,
       "lock_status": "submitted",
       "review_status": "waiting",
-      "review_id": "26808",
+      "review_id": "26876",
       "official_enabled": true,
       "policy": "auto_sync",
       "policy_note": "",
@@ -1378,12 +1378,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52702657690,
-        "run_number": 102,
+        "run_id": 52828427727,
+        "run_number": 103,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/rsshub-adapter/actions/runs/52702657690",
-        "created_at": "2026-12-30T07:24:17Z"
+        "html_url": "https://github.com/lazycat-adapter/rsshub-adapter/actions/runs/52828427727",
+        "created_at": "2026-12-30T19:56:56Z"
       },
       "drift": []
     },
@@ -1471,12 +1471,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52747903945,
-        "run_number": 12,
+        "run_id": 52853610659,
+        "run_number": 13,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/searxng-adapter/actions/runs/52747903945",
-        "created_at": "2026-12-30T12:15:23Z"
+        "html_url": "https://github.com/lazycat-adapter/searxng-adapter/actions/runs/52853610659",
+        "created_at": "2026-12-30T22:31:28Z"
       },
       "drift": []
     },
@@ -1502,12 +1502,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52700240004,
-        "run_number": 67,
+        "run_id": 52827521256,
+        "run_number": 68,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/siyuan-note-adapter/actions/runs/52700240004",
-        "created_at": "2026-12-30T07:07:22Z"
+        "html_url": "https://github.com/lazycat-adapter/siyuan-note-adapter/actions/runs/52827521256",
+        "created_at": "2026-12-30T19:51:32Z"
       },
       "drift": []
     },
@@ -1626,12 +1626,12 @@
         "has_schedule": true
       },
       "ci": {
-        "run_id": 52748701390,
-        "run_number": 84,
+        "run_id": 52853221329,
+        "run_number": 85,
         "status": "completed",
         "conclusion": "success",
-        "html_url": "https://github.com/lazycat-adapter/vaultwarden-adapter/actions/runs/52748701390",
-        "created_at": "2026-12-30T12:20:20Z"
+        "html_url": "https://github.com/lazycat-adapter/vaultwarden-adapter/actions/runs/52853221329",
+        "created_at": "2026-12-30T22:29:04Z"
       },
       "drift": []
     },

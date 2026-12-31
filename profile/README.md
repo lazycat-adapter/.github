@@ -2,7 +2,7 @@
 
 懒猫微服应用自动化适配组织 — 坚持**一应用一仓**、统一复用 [`lazycat-action@v1`](https://github.com/lazycat-adapter/lazycat-action) 引擎与 SDK 发布通道。
 
-> 🕒 最近巡检：`2026-12-30T19:28:05+00:00` · 总计 **55** 个适配仓 · 自动跟进 **54** · 人工/关闭 **1** · 商店已同步 **44** · 审核中 **9** · 异常告警 **1**
+> 🕒 最近巡检：`2026-12-31T01:30:00+00:00` · 总计 **55** 个适配仓 · 自动跟进 **54** · 人工/关闭 **1** · 商店已同步 **44** · 审核中 **9** · 异常告警 **1**
 
 📥 **需要接入新应用或反馈问题？** 前往 [提交新应用接入 / 问题反馈 Issue](https://github.com/lazycat-adapter/.github/issues/new/choose)。
 
@@ -64,7 +64,7 @@
 | [`cloud.lazycat.app.qbittorrent`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.qbittorrent) | [`qbittorrent-adapter`](https://github.com/lazycat-adapter/qbittorrent-adapter) | `6.3.3` / `6.3.3` | ✅⁠ ⁠已⁠同⁠步 | `approved #26547` | ok |
 | [`cloud.lazycat.app.qinglong`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.qinglong) | [`qinglong-adapter`](https://github.com/lazycat-adapter/qinglong-adapter) | `2.25.0` / `2.24.0` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26815` | ok |
 | [`cloud.lazycat.app.radarr`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.radarr) | [`radarr-adapter`](https://github.com/lazycat-adapter/radarr-adapter) | `7.1.2` / `7.1.2` | ✅⁠ ⁠已⁠同⁠步 | `approved #26555` | ok |
-| [`cloud.lazycat.app.rsshub`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.rsshub) | [`rsshub-adapter`](https://github.com/lazycat-adapter/rsshub-adapter) | `2026.12.9046` / `2026.12.9040` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26808` | ok |
+| [`cloud.lazycat.app.rsshub`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.rsshub) | [`rsshub-adapter`](https://github.com/lazycat-adapter/rsshub-adapter) | `2026.12.9048` / `2026.12.9040` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26876` | ok |
 | [`cloud.lazycat.app.gitearunner`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.gitearunner) | [`runner-adapter`](https://github.com/lazycat-adapter/runner-adapter) | `6.2.1` / `6.2.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #25541` | ok |
 | [`white.lazycat.app.rustfs`](https://lazycat.cloud/appstore/detail/white.lazycat.app.rustfs) | [`rustfs-adapter`](https://github.com/lazycat-adapter/rustfs-adapter) | `1.1.0` / `1.1.1` | ⏳⁠ ⁠待⁠更⁠新 | `approved #25698` | ok |
 | [`xyz.mxue.searxng`](https://lazycat.cloud/appstore/detail/xyz.mxue.searxng) | [`searxng-adapter`](https://github.com/lazycat-adapter/searxng-adapter) | `2026.12.29` / `2026.12.29` | ✅⁠ ⁠已⁠同⁠步 | `approved #26755` | ok |
