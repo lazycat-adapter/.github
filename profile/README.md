@@ -2,7 +2,7 @@
 
 懒猫微服应用自动化适配组织 — 坚持**一应用一仓**、统一复用 [`lazycat-action@v1`](https://github.com/lazycat-adapter/lazycat-action) 引擎与 SDK 发布通道。
 
-> 🕒 最近巡检：`2026-12-31T01:30:00+00:00` · 总计 **55** 个适配仓 · 自动跟进 **54** · 人工/关闭 **1** · 商店已同步 **44** · 审核中 **9** · 异常告警 **1**
+> 🕒 最近巡检：`2026-12-31T01:39:27+00:00` · 总计 **55** 个适配仓 · 自动跟进 **54** · 人工/关闭 **1** · 商店已同步 **44** · 审核中 **9** · 异常告警 **0**
 
 📥 **需要接入新应用或反馈问题？** 前往 [提交新应用接入 / 问题反馈 Issue](https://github.com/lazycat-adapter/.github/issues/new/choose)。
 
@@ -12,10 +12,6 @@
 | --- | --- | --- |
 | [`lazycat-action`](https://github.com/lazycat-adapter/lazycat-action) | 公用 | 公用 CI/打包/发布引擎 |
 | [`cloner-builder`](https://github.com/lazycat-adapter/cloner-builder) | 测试 | 测试用仓库 |
-
-## ⚠️ 待处理异常
-
-- **CI 运行失败** `goofish-adapter`：最近一次运行 `#15` 结论为 `failure`（[查看日志](https://github.com/lazycat-adapter/goofish-adapter/actions/runs/52736259991)）
 
 ## 📦 应用适配总览
 
@@ -39,7 +35,7 @@
 | [`cloud.lazycat.app.fluxdown`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.fluxdown) | [`fluxdown-adapter`](https://github.com/lazycat-adapter/fluxdown-adapter) | `0.6.15` / `0.6.15` | ✅⁠ ⁠已⁠同⁠步 | `approved #26276` | ok |
 | [`cloud.lazycat.app.gitea`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.gitea) | [`gitea-adapter`](https://github.com/lazycat-adapter/gitea-adapter) | `29.0.0` / `28.5.1` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26810` | ok |
 | [`cloud.lazycat.app.go-novel-dl`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.go-novel-dl) | [`go-novel-dl-adapter`](https://github.com/lazycat-adapter/go-novel-dl-adapter) | `1.1.1` / `1.1.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #26299` | ok |
-| [`cloud.lazycat.app.ai-goofish-monitor`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.ai-goofish-monitor) | [`goofish-adapter`](https://github.com/lazycat-adapter/goofish-adapter) | `2.5.3` / `2.5.3` | ❌⁠ ⁠C⁠I⁠失⁠败 | `approved #25581` | ok |
+| [`cloud.lazycat.app.ai-goofish-monitor`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.ai-goofish-monitor) | [`goofish-adapter`](https://github.com/lazycat-adapter/goofish-adapter) | `2.5.3` / `2.5.3` | ✅⁠ ⁠已⁠同⁠步 | `approved #25581` | ok |
 | [`cloud.lazycat.app.happycoder`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.happycoder) | [`happycoder-adapter`](https://github.com/lazycat-adapter/happycoder-adapter) | `1.5.5` / `1.5.5` | ✅⁠ ⁠已⁠同⁠步 | `approved #24005` | ok |
 | [`iamxiaoe.lzcapp.homeassistant`](https://lazycat.cloud/appstore/detail/iamxiaoe.lzcapp.homeassistant) | [`home-assistant-adapter`](https://github.com/lazycat-adapter/home-assistant-adapter) | `2026.12.4` / `2026.12.4` | ✅⁠ ⁠已⁠同⁠步 | `approved #26758` | ok |
 | [`com.luck.lazycat.notebook`](https://lazycat.cloud/appstore/detail/com.luck.lazycat.notebook) | [`i-notebook-adapter`](https://github.com/lazycat-adapter/i-notebook-adapter) | `0.19.1` / `0.19.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #25584` | ok |
