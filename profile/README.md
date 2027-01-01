@@ -2,7 +2,7 @@
 
 懒猫微服应用自动化适配组织 — 坚持**一应用一仓**、统一复用 [`lazycat-action@v1`](https://github.com/lazycat-adapter/lazycat-action) 引擎与 SDK 发布通道。
 
-> 🕒 最近巡检：`2027-01-01T07:01:03+00:00` · 总计 **57** 个适配仓 · 自动跟进 **56** · 人工/关闭 **1** · 商店已同步 **49** · 审核中 **4** · 异常告警 **2**
+> 🕒 最近巡检：`2027-01-01T19:47:12+00:00` · 总计 **57** 个适配仓 · 自动跟进 **56** · 人工/关闭 **1** · 商店已同步 **44** · 审核中 **9** · 异常告警 **1**
 
 📥 **需要接入新应用或反馈问题？** 前往 [提交新应用接入 / 问题反馈 Issue](https://github.com/lazycat-adapter/.github/issues/new/choose)。
 
@@ -16,7 +16,6 @@
 ## ⚠️ 待处理异常
 
 - **CI 运行失败** `tbl-adapter`：最近一次运行 `#1` 结论为 `failure`（[查看日志](https://github.com/lazycat-adapter/tbl-adapter/actions/runs/53079920218)）
-- **CI 运行失败** `toonflow-adapter`：最近一次运行 `#13` 结论为 `failure`（[查看日志](https://github.com/lazycat-adapter/toonflow-adapter/actions/runs/52952862113)）
 
 ## 📦 应用适配总览
 
@@ -24,7 +23,7 @@
 | :--- | :--- | :--- | :---: | :--- | :--- |
 | [`cloud.lazycat.app.affine2`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.affine2) | [`affine2-adapter`](https://github.com/lazycat-adapter/affine2-adapter) | `0.27.9` / `0.27.9` | ✅⁠ ⁠已⁠同⁠步 | `approved #26811` | ok |
 | [`cloud.lazycat.app.agentsanywhere`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.agentsanywhere) | [`agents-anywhere-adapter`](https://github.com/lazycat-adapter/agents-anywhere-adapter) | `2.2.2` / `2.2.2` | ✅⁠ ⁠已⁠同⁠步 | `approved #25207` | ok |
-| [`dev.libr.anirss`](https://lazycat.cloud/appstore/detail/dev.libr.anirss) | [`anirss-adapter`](https://github.com/lazycat-adapter/anirss-adapter) | `4.1.7` / `4.1.7` | ✅⁠ ⁠已⁠同⁠步 | `approved #26488` | ok |
+| [`dev.libr.anirss`](https://lazycat.cloud/appstore/detail/dev.libr.anirss) | [`anirss-adapter`](https://github.com/lazycat-adapter/anirss-adapter) | `4.1.8` / `4.1.7` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27053` | ok |
 | [`cloud.lazycat.app.autobangumi`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.autobangumi) | [`autobangumi-adapter`](https://github.com/lazycat-adapter/autobangumi-adapter) | `4.0.4` / `4.0.4` | ✅⁠ ⁠已⁠同⁠步 | `approved #26611` | ok |
 | [`cloud.lzaycat.app.bilinote`](https://lazycat.cloud/appstore/detail/cloud.lzaycat.app.bilinote) | [`bilinote-adapter`](https://github.com/lazycat-adapter/bilinote-adapter) | `2.4.5` / `2.4.5` | ✅⁠ ⁠已⁠同⁠步 | `approved #24386` | ok |
 | [`cloud.lazycat.app.bilisum1`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.bilisum1) | [`bilisum-adapter`](https://github.com/lazycat-adapter/bilisum-adapter) | `1.21.3` / `1.21.3` | ✅⁠ ⁠已⁠同⁠步 | `approved #24084` | ok |
@@ -46,7 +45,7 @@
 | [`com.luck.lazycat.notebook`](https://lazycat.cloud/appstore/detail/com.luck.lazycat.notebook) | [`i-notebook-adapter`](https://github.com/lazycat-adapter/i-notebook-adapter) | `0.19.1` / `0.19.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #25584` | ok |
 | [`peter.lazycat.app.icloudpd`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.icloudpd) | [`icloudpd-adapter`](https://github.com/lazycat-adapter/icloudpd-adapter) | `1.37.1` / `-` | ⏳⁠ ⁠审⁠核⁠中 | `waiting #26837` | ok |
 | [`dev.libr.immich`](https://lazycat.cloud/appstore/detail/dev.libr.immich) | [`immich-adapter`](https://github.com/lazycat-adapter/immich-adapter) | `4.0.1` / `4.0.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #25940` | ok |
-| [`cloud.lazycat.app.jackett`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.jackett) | [`jackett-adapter`](https://github.com/lazycat-adapter/jackett-adapter) | `0.25.388` / `0.25.360` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27033` | ok |
+| [`cloud.lazycat.app.jackett`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.jackett) | [`jackett-adapter`](https://github.com/lazycat-adapter/jackett-adapter) | `0.25.407` / `0.25.360` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27075` | ok |
 | [`cloud.lazycat.app.jellyfinsingle`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.jellyfinsingle) | [`jellyfinsingle-adapter`](https://github.com/lazycat-adapter/jellyfinsingle-adapter) | `12.4.1` / `12.4.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #26300` | ok |
 | [`peter.lazycat.app.jenkins`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.jenkins) | [`jenkins-adapter`](https://github.com/lazycat-adapter/jenkins-adapter) | `2.580.3` / `2.580.3` | ✅⁠ ⁠已⁠同⁠步 | `approved #23979` | ok |
 | [`cloud.lazycat.app.landppt`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.landppt) | [`landppt-adapter`](https://github.com/lazycat-adapter/landppt-adapter) | `0.6.0` / `0.6.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #25405` | ok |
@@ -58,22 +57,22 @@
 | [`cloud.lazycat.app.octop1`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.octop1) | [`octop-adapter`](https://github.com/lazycat-adapter/octop-adapter) | `1.0.4` / `1.0.4` | ✅⁠ ⁠已⁠同⁠步 | `approved #26275` | ok |
 | [`cloud.lazycat.app.opennotebook`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.opennotebook) | [`open-notebook-adapter`](https://github.com/lazycat-adapter/open-notebook-adapter) | `1.16.3` / `1.16.3` | ✅⁠ ⁠已⁠同⁠步 | `approved #25657` | ok |
 | [`cloud.lazycat.app.outline`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.outline) | [`outline-adapter`](https://github.com/lazycat-adapter/outline-adapter) | `1.14.2` / `1.14.2` | ✅⁠ ⁠已⁠同⁠步 | `approved #26272` | ok |
-| [`peter.lazycat.app.paseo`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.paseo) | [`paseo-adapter`](https://github.com/lazycat-adapter/paseo-adapter) | `0.23.2` / `0.23.2` | ✅⁠ ⁠已⁠同⁠步 | `approved #26834` | ok |
+| [`peter.lazycat.app.paseo`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.paseo) | [`paseo-adapter`](https://github.com/lazycat-adapter/paseo-adapter) | `0.23.3` / `0.23.2` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27067` | ok |
 | [`cloud.lazycat.app.pilotdeck1`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.pilotdeck1) | [`pilotdeck-adapter`](https://github.com/lazycat-adapter/pilotdeck-adapter) | `2026.12.30` / `2026.12.30` | ✅⁠ ⁠已⁠同⁠步 | `approved #26840` | ok |
 | [`cloud.lazycat.app.plex`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.plex) | [`plex-adapter`](https://github.com/lazycat-adapter/plex-adapter) | `1.43.7` / `1.43.7` | ✅⁠ ⁠已⁠同⁠步 | `approved #24530` | ok |
 | [`cloud.lazycat.app.prowlarr`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.prowlarr) | [`prowlarr-adapter`](https://github.com/lazycat-adapter/prowlarr-adapter) | `3.2.2` / `3.2.2` | ✅⁠ ⁠已⁠同⁠步 | `approved #26552` | ok |
 | [`cloud.lazycat.app.qbittorrent`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.qbittorrent) | [`qbittorrent-adapter`](https://github.com/lazycat-adapter/qbittorrent-adapter) | `6.3.3` / `6.3.3` | ✅⁠ ⁠已⁠同⁠步 | `approved #26547` | ok |
 | [`cloud.lazycat.app.qinglong`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.qinglong) | [`qinglong-adapter`](https://github.com/lazycat-adapter/qinglong-adapter) | `2.25.0` / `2.25.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #26815` | ok |
 | [`cloud.lazycat.app.radarr`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.radarr) | [`radarr-adapter`](https://github.com/lazycat-adapter/radarr-adapter) | `7.1.2` / `7.1.2` | ✅⁠ ⁠已⁠同⁠步 | `approved #26555` | ok |
-| [`cloud.lazycat.app.rsshub`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.rsshub) | [`rsshub-adapter`](https://github.com/lazycat-adapter/rsshub-adapter) | `2026.12.9052` / `2026.12.9040` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27026` | ok |
+| [`cloud.lazycat.app.rsshub`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.rsshub) | [`rsshub-adapter`](https://github.com/lazycat-adapter/rsshub-adapter) | `2027.1.9053` / `2026.12.9040` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27050` | ok |
 | [`cloud.lazycat.app.gitearunner`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.gitearunner) | [`runner-adapter`](https://github.com/lazycat-adapter/runner-adapter) | `6.2.1` / `6.2.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #25541` | ok |
 | [`white.lazycat.app.rustfs`](https://lazycat.cloud/appstore/detail/white.lazycat.app.rustfs) | [`rustfs-adapter`](https://github.com/lazycat-adapter/rustfs-adapter) | `1.1.0` / `1.1.1` | ⏳⁠ ⁠待⁠更⁠新 | `approved #25698` | ok |
-| [`xyz.mxue.searxng`](https://lazycat.cloud/appstore/detail/xyz.mxue.searxng) | [`searxng-adapter`](https://github.com/lazycat-adapter/searxng-adapter) | `2026.12.29` / `2026.12.29` | ✅⁠ ⁠已⁠同⁠步 | `approved #26755` | ok |
+| [`xyz.mxue.searxng`](https://lazycat.cloud/appstore/detail/xyz.mxue.searxng) | [`searxng-adapter`](https://github.com/lazycat-adapter/searxng-adapter) | `2027.1.1` / `2026.12.29` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27071` | ok |
 | [`cloud.lazycat.app.siyuan`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.siyuan) | [`siyuan-note-adapter`](https://github.com/lazycat-adapter/siyuan-note-adapter) | `3.9.1` / `3.9.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #26123` | ok |
 | [`peter.lazycat.app.sparky-fitness`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.sparky-fitness) | [`sparky-fitness-adapter`](https://github.com/lazycat-adapter/sparky-fitness-adapter) | `1.14.1` / `-` | 🆕⁠ ⁠未⁠上⁠架 | - | ok |
 | [`cloud.lazycat.app.tbl`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.tbl) | [`tbl-adapter`](https://github.com/lazycat-adapter/tbl-adapter) | `1.8.6` / `0.0.2` | ❌⁠ ⁠C⁠I⁠失⁠败 | - | ok |
-| [`peter.lazycat.app.toonflow`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.toonflow) | [`toonflow-adapter`](https://github.com/lazycat-adapter/toonflow-adapter) | `2.1.1` / `2.1.1` | ❌⁠ ⁠C⁠I⁠失⁠败 | `canceled #25904` | ok |
-| [`peter.lazycat.app.trilium`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.trilium) | [`trilium-adapter`](https://github.com/lazycat-adapter/trilium-adapter) | `0.109.0` / `0.109.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #26342` | ok |
+| [`peter.lazycat.app.toonflow`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.toonflow) | [`toonflow-adapter`](https://github.com/lazycat-adapter/toonflow-adapter) | `2.2.0` / `2.1.1` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27068` | ok |
+| [`peter.lazycat.app.trilium`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.trilium) | [`trilium-adapter`](https://github.com/lazycat-adapter/trilium-adapter) | `0.109.1` / `0.109.0` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27062` | ok |
 | [`cloud.lazycat.app.uptime-kuma`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.uptime-kuma) | [`uptime-kuma-adapter`](https://github.com/lazycat-adapter/uptime-kuma-adapter) | `2.5.15` / `2.5.14` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26971` | ok |
 | [`cloud.lazycat.app.vaultwarden`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.vaultwarden) | [`vaultwarden-adapter`](https://github.com/lazycat-adapter/vaultwarden-adapter) | `1.38.0` / `1.38.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #25852` | ok |
 | [`cloud.lazycat.app.vuetorrent`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.vuetorrent) | [`vue-torrent-adapter`](https://github.com/lazycat-adapter/vue-torrent-adapter) | `4.41.0` / `4.41.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #26343` | ok |
