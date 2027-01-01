@@ -2,7 +2,7 @@
 
 懒猫微服应用自动化适配组织 — 坚持**一应用一仓**、统一复用 [`lazycat-action@v1`](https://github.com/lazycat-adapter/lazycat-action) 引擎与 SDK 发布通道。
 
-> 🕒 最近巡检：`2026-12-31T19:49:23+00:00` · 总计 **55** 个适配仓 · 自动跟进 **54** · 人工/关闭 **1** · 商店已同步 **50** · 审核中 **4** · 异常告警 **2**
+> 🕒 最近巡检：`2027-01-01T07:01:03+00:00` · 总计 **57** 个适配仓 · 自动跟进 **56** · 人工/关闭 **1** · 商店已同步 **49** · 审核中 **4** · 异常告警 **2**
 
 📥 **需要接入新应用或反馈问题？** 前往 [提交新应用接入 / 问题反馈 Issue](https://github.com/lazycat-adapter/.github/issues/new/choose)。
 
@@ -15,7 +15,7 @@
 
 ## ⚠️ 待处理异常
 
-- **CI 运行失败** `jackett-adapter`：最近一次运行 `#14` 结论为 `failure`（[查看日志](https://github.com/lazycat-adapter/jackett-adapter/actions/runs/52986501808)）
+- **CI 运行失败** `tbl-adapter`：最近一次运行 `#1` 结论为 `failure`（[查看日志](https://github.com/lazycat-adapter/tbl-adapter/actions/runs/53079920218)）
 - **CI 运行失败** `toonflow-adapter`：最近一次运行 `#13` 结论为 `failure`（[查看日志](https://github.com/lazycat-adapter/toonflow-adapter/actions/runs/52952862113)）
 
 ## 📦 应用适配总览
@@ -46,7 +46,7 @@
 | [`com.luck.lazycat.notebook`](https://lazycat.cloud/appstore/detail/com.luck.lazycat.notebook) | [`i-notebook-adapter`](https://github.com/lazycat-adapter/i-notebook-adapter) | `0.19.1` / `0.19.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #25584` | ok |
 | [`peter.lazycat.app.icloudpd`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.icloudpd) | [`icloudpd-adapter`](https://github.com/lazycat-adapter/icloudpd-adapter) | `1.37.1` / `-` | ⏳⁠ ⁠审⁠核⁠中 | `waiting #26837` | ok |
 | [`dev.libr.immich`](https://lazycat.cloud/appstore/detail/dev.libr.immich) | [`immich-adapter`](https://github.com/lazycat-adapter/immich-adapter) | `4.0.1` / `4.0.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #25940` | ok |
-| [`cloud.lazycat.app.jackett`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.jackett) | [`jackett-adapter`](https://github.com/lazycat-adapter/jackett-adapter) | `0.25.360` / `0.25.360` | ❌⁠ ⁠C⁠I⁠失⁠败 | `waiting #26864` | ok |
+| [`cloud.lazycat.app.jackett`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.jackett) | [`jackett-adapter`](https://github.com/lazycat-adapter/jackett-adapter) | `0.25.388` / `0.25.360` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27033` | ok |
 | [`cloud.lazycat.app.jellyfinsingle`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.jellyfinsingle) | [`jellyfinsingle-adapter`](https://github.com/lazycat-adapter/jellyfinsingle-adapter) | `12.4.1` / `12.4.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #26300` | ok |
 | [`peter.lazycat.app.jenkins`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.jenkins) | [`jenkins-adapter`](https://github.com/lazycat-adapter/jenkins-adapter) | `2.580.3` / `2.580.3` | ✅⁠ ⁠已⁠同⁠步 | `approved #23979` | ok |
 | [`cloud.lazycat.app.landppt`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.landppt) | [`landppt-adapter`](https://github.com/lazycat-adapter/landppt-adapter) | `0.6.0` / `0.6.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #25405` | ok |
@@ -65,11 +65,13 @@
 | [`cloud.lazycat.app.qbittorrent`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.qbittorrent) | [`qbittorrent-adapter`](https://github.com/lazycat-adapter/qbittorrent-adapter) | `6.3.3` / `6.3.3` | ✅⁠ ⁠已⁠同⁠步 | `approved #26547` | ok |
 | [`cloud.lazycat.app.qinglong`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.qinglong) | [`qinglong-adapter`](https://github.com/lazycat-adapter/qinglong-adapter) | `2.25.0` / `2.25.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #26815` | ok |
 | [`cloud.lazycat.app.radarr`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.radarr) | [`radarr-adapter`](https://github.com/lazycat-adapter/radarr-adapter) | `7.1.2` / `7.1.2` | ✅⁠ ⁠已⁠同⁠步 | `approved #26555` | ok |
-| [`cloud.lazycat.app.rsshub`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.rsshub) | [`rsshub-adapter`](https://github.com/lazycat-adapter/rsshub-adapter) | `2026.12.9050` / `2026.12.9040` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26933` | ok |
+| [`cloud.lazycat.app.rsshub`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.rsshub) | [`rsshub-adapter`](https://github.com/lazycat-adapter/rsshub-adapter) | `2026.12.9052` / `2026.12.9040` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #27026` | ok |
 | [`cloud.lazycat.app.gitearunner`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.gitearunner) | [`runner-adapter`](https://github.com/lazycat-adapter/runner-adapter) | `6.2.1` / `6.2.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #25541` | ok |
 | [`white.lazycat.app.rustfs`](https://lazycat.cloud/appstore/detail/white.lazycat.app.rustfs) | [`rustfs-adapter`](https://github.com/lazycat-adapter/rustfs-adapter) | `1.1.0` / `1.1.1` | ⏳⁠ ⁠待⁠更⁠新 | `approved #25698` | ok |
 | [`xyz.mxue.searxng`](https://lazycat.cloud/appstore/detail/xyz.mxue.searxng) | [`searxng-adapter`](https://github.com/lazycat-adapter/searxng-adapter) | `2026.12.29` / `2026.12.29` | ✅⁠ ⁠已⁠同⁠步 | `approved #26755` | ok |
 | [`cloud.lazycat.app.siyuan`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.siyuan) | [`siyuan-note-adapter`](https://github.com/lazycat-adapter/siyuan-note-adapter) | `3.9.1` / `3.9.1` | ✅⁠ ⁠已⁠同⁠步 | `approved #26123` | ok |
+| [`peter.lazycat.app.sparky-fitness`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.sparky-fitness) | [`sparky-fitness-adapter`](https://github.com/lazycat-adapter/sparky-fitness-adapter) | `1.14.1` / `-` | 🆕⁠ ⁠未⁠上⁠架 | - | ok |
+| [`cloud.lazycat.app.tbl`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.tbl) | [`tbl-adapter`](https://github.com/lazycat-adapter/tbl-adapter) | `1.8.6` / `0.0.2` | ❌⁠ ⁠C⁠I⁠失⁠败 | - | ok |
 | [`peter.lazycat.app.toonflow`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.toonflow) | [`toonflow-adapter`](https://github.com/lazycat-adapter/toonflow-adapter) | `2.1.1` / `2.1.1` | ❌⁠ ⁠C⁠I⁠失⁠败 | `canceled #25904` | ok |
 | [`peter.lazycat.app.trilium`](https://lazycat.cloud/appstore/detail/peter.lazycat.app.trilium) | [`trilium-adapter`](https://github.com/lazycat-adapter/trilium-adapter) | `0.109.0` / `0.109.0` | ✅⁠ ⁠已⁠同⁠步 | `approved #26342` | ok |
 | [`cloud.lazycat.app.uptime-kuma`](https://lazycat.cloud/appstore/detail/cloud.lazycat.app.uptime-kuma) | [`uptime-kuma-adapter`](https://github.com/lazycat-adapter/uptime-kuma-adapter) | `2.5.15` / `2.5.14` | ⏳⁠ ⁠待⁠更⁠新 | `waiting #26971` | ok |
